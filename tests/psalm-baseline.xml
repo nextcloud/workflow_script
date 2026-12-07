@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.14.3@d0b040a91f280f071c1abcb1b77ce3822058725a">
+<files psalm-version="7.19.0@b1b1b179f15edd1ef8c10c58cc5486dc3f458dc8">
   <file src="lib/BackgroundJobs/Launcher.php">
     <ForbiddenCode>
       <code><![CDATA[shell_exec($wrapper)]]></code>
@@ -14,9 +14,7 @@
     </ForbiddenCode>
     <UndefinedClass>
       <code><![CDATA[File]]></code>
-      <code><![CDATA[GroupFolderStorage]]></code>
       <code><![CDATA[NoUserException]]></code>
-      <code><![CDATA[SharedStorage]]></code>
     </UndefinedClass>
   </file>
 </files>
