@@ -19,5 +19,6 @@
 	<stubs>
 		<file name="tests/stubs/oc_hooks_emitter.php" />
 		<file name="tests/stubs/oca_approval_events_approvalstatechangedevent.php" />
+		<file name="tests/stubs/oca_storages.php" />
 	</stubs>
 </psalm>
